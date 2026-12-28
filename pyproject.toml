@@ -46,7 +46,7 @@ launch-crew-bench = "hierarchical_crew.bench:main"
 [tool.poetry.dependencies]
 python = ">=3.11,<3.14"
 crewai = ">=1.15.30,<2"
-pydantic = ">=2.11.9,<2.13"
+pydantic = ">=2.11.9,<2.15"
 anthropic = { version = "~0.73", optional = true }
 
 [tool.poetry.extras]
